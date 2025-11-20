@@ -22,8 +22,9 @@ VALUES
 (79,"potato",30,4,6,2,29,11,0,0);
 
 -- 3
-select productname, supplierid
-from northwind.products;
+select p.productname, s.companyname
+from products p left join suppliers s 
+on p.supplierid = s.supplierid;
 
 -- 4
 Update northwind.products
